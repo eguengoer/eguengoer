@@ -1,4 +1,4 @@
-# Engin Gungor
+# Engin Güngör
 
 ### Junior Software Developer | Backend, Full Stack & LLM Integration
 
