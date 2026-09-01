@@ -140,7 +140,7 @@ University project developed in a six-person team. Implemented examination/cours
 
 ## Current Focus
 
-- Backend engineering with **Java / Spring Boot** and **C# / .NET**
+- Backend engineering with **Java / Spring Boot**, **C# / .NET** and **Python**
 - Full-stack development with **React / TypeScript**
 - Relational data modelling with **PostgreSQL**
 - Containerized development with **Docker** and **Kubernetes**
