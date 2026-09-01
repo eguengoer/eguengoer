@@ -151,7 +151,7 @@ University project developed in a six-person team. Implemented examination/cours
 ## Contact
 
 - **Email:** [gungor.engin@outlook.de](mailto:gungor.engin@outlook.de)
-- **LinkedIn:** [Engin Güngör](https://www.linkedin.com/in/engin-güngör-204ab6313)
+- **LinkedIn:** [Engin Güngör](https://www.linkedin.com/in/engin-guengoer)
 - **GitHub:** [@eguengoer](https://github.com/eguengoer)
 
 ---
