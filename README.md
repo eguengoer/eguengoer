@@ -1,114 +1,159 @@
 # Engin Güngör
 
-### Junior Software Developer | Backend, Full Stack & LLM Integration
+### Backend & Full-Stack Software Developer
 
-I am a Computer Science graduate with hands-on experience building robust backend and web applications with **Java, Python, and Rust**. My main interests are data-driven systems, relational databases, and the practical integration of Large Language Models (LLMs). I combine clean software architecture with a structured, analytical, and collaborative approach to development.
+Computer Science graduate focused on **backend and full-stack development** with **Java / Spring Boot**, **C# / .NET** and **Python**.  
+I build end-to-end applications with **React / TypeScript**, **PostgreSQL**, **Docker**, and modern **RAG / LLM integrations**.
 
-I am particularly interested in full stack development, API design, automation, and intelligent data processing.
+Currently, I am developing a **multi-tenant RAG knowledge platform** with ASP.NET Core, PostgreSQL, Qdrant, Gemini embeddings, hybrid retrieval, and a React frontend.
+
+---
 
 ## Tech Stack
 
-| Area | Technologies and Topics |
-| --- | --- |
-| Backend & APIs | Java, Spring Boot, Python, FastAPI, Rust, REST APIs, Jakarta EE |
-| Data & Persistence | PostgreSQL, data modelling, relational databases, CSV exports |
-| Web Development | HTML, CSS, JavaScript, server-side web applications |
-| AI & Automation | LLM integration, Ollama, prompt engineering, data extraction |
-| Quality & Collaboration | Git, Maven, Unit testing, Docker, Kubernetes, CI/CD, agile teamwork |
+### Backend
 
-## Selected Projects
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### UrbanPulse - Full-Stack City Simulation
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Data & Persistence
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### DevOps & Tooling
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Git](https://img.shields.io/badge/Git/Github-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![CI](https://img.shields.io/badge/Continuous_Integration-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### AI / Retrieval
+
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-444444?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector_Search-Hybrid_Retrieval-444444?style=for-the-badge)
+
+---
+
+## Projects
+
+### RAG Knowledge Platform
+
+**C# · .NET 10 · ASP.NET Core · React · TypeScript · PostgreSQL · Qdrant · Gemini**
+
+A multi-tenant knowledge platform for uploading, processing, and querying documents through retrieval-augmented generation.
+
+- Built with **Clean Architecture**, ASP.NET Core Identity, project-based RBAC, JWT access tokens, and rotating refresh tokens
+- Implemented an asynchronous document-ingestion pipeline with secure upload validation, structured/code-aware chunking, Gemini embeddings, and Qdrant indexing
+- Added **hybrid dense + sparse retrieval**, Reciprocal Rank Fusion, deterministic reranking, source metadata, and project-isolated search
+- Built a SignalR-based streaming chat with conversation memory, citations, controlled refusal behavior, and prompt-injection protections
+- Added extensive automated testing across .NET, infrastructure, security, project isolation, RAG evaluation, and React components
+- Added GitHub Actions CI for build, test, integration checks, generated API-client validation, security scans, and RAG evaluation
+
+> Repository link coming soon.
+
+<!-- Replace the line above with:
+[View repository](YOUR_RAG_REPOSITORY_URL)
+-->
+
+<!-- Add screenshot here when ready:
+<p align="center">
+  <img src="YOUR_RAG_SCREENSHOT_PATH" alt="RAG Knowledge Platform" width="900">
+</p>
+-->
+
+---
+
+### UrbanPulse — Full-Stack City Planning Simulation
 
 [View repository](https://github.com/eguengoer/UrbanPulse)
 
-UrbanPulse is an interactive city-planning and simulation application that turns user decisions into visible, persisted consequences. Authenticated users create scenario-based cities, plan roads and building areas directly on a 30x30 grid, manage their budget, run simulation ticks, and analyse traffic and pollution through heatmaps.
+**Java · Spring Boot · Spring Security · React · TypeScript · PostgreSQL · Docker · Kubernetes**
 
-The project demonstrates a complete full-stack product flow: a React frontend provides direct manipulation and visual feedback, while a Spring Boot backend enforces domain rules, ownership, and economic constraints before storing the city state in PostgreSQL.
+A browser-based city-planning simulation in which users create cities on a 30×30 grid and see the economic, environmental, and infrastructure consequences of their decisions.
 
-**Key contributions and implementation:**
+- Built a Spring Boot REST API for authentication, city management, scenarios, simulation ticks, events, and persisted snapshots
+- Implemented JWT authentication, Spring Security, JPA/Hibernate, Flyway migrations, and server-side city ownership checks
+- Implemented atomic bulk placement so drag operations are only persisted if all affected tiles and budget rules are valid
+- Built server-side simulation logic for population, jobs, energy, traffic, pollution, satisfaction, budget, and maintenance costs
+- Developed a React/TypeScript interface with drag placement, dashboards, heatmaps, metrics, timelines, and persisted city state
+- Containerized backend, frontend, and PostgreSQL with Docker Compose and created Kubernetes manifests with probes, resource limits, persistent storage, and hardened container settings
+- Added GitHub Actions CI with backend/frontend tests, Docker-build validation, Trivy scans, Kustomize rendering, and kubeconform validation
 
-- Built a JWT-based authentication flow with registration, login, protected API endpoints, and user-owned cities.
-- Designed REST APIs and Spring Boot domain logic for city creation, scenario selection, tile placement, simulation ticks, events, warnings, and metric snapshots.
-- Implemented drag-based bulk placement for roads and rectangular building areas, including server-side atomic validation and budget checks.
-- Created a simulation economy with construction costs, maintenance, tax income, refunds, and budget-aware placement rules.
-- Developed interactive React dashboards with traffic and pollution heatmaps, simulation metrics, event timelines, loading and error states, and persisted city selection.
-- Added PostgreSQL persistence with Flyway migrations, automated backend/frontend tests, Docker Compose for the full local stack, and Kubernetes manifests for local cluster experiments.
-
-**Technologies:** Java, Spring Boot, Spring Security, React, TypeScript, PostgreSQL, Flyway, JWT, REST APIs, Docker Compose, Nginx, Kubernetes, Maven, Vitest, GitHub Actions
+<!-- Add screenshot here:
+<p align="center">
+  <img src="YOUR_URBANPULSE_SCREENSHOT_PATH" alt="UrbanPulse city simulation" width="900">
+</p>
+-->
 
 ---
 
 ### LLM-Powered Web Scraping System
 
-**Bachelor's Thesis** - [View repository](https://github.com/eguengoer/LLM-Web-Scraper)
+**Bachelor's Thesis** · [View repository](https://github.com/eguengoer/LLM-Web-Scraper)
 
-An automated system for reliably extracting structured data from websites. The application combines conventional web scraping with Large Language Models to generate, evaluate, and improve extraction rules automatically.
+**Python · Scrapy · FastAPI · PostgreSQL · Ollama · XPath**
 
-The goal was not simply to retrieve individual pieces of content from a web page. Instead, I developed a reusable extraction pipeline that aims to produce robust results across varying website structures. LLMs generate XPath expressions, assess their quality against reference data, and provide a fallback when a rule cannot reliably extract a value.
+An automated system for extracting structured web data using conventional scraping together with LLM-generated extraction rules and fallback extraction.
 
-**Key contributions and implementation:**
-
-- Designed and implemented an end-to-end web data extraction pipeline using Python and Scrapy.
-- Integrated LLMs through Ollama to generate and optimise XPath selectors.
-- Developed an evaluation approach for generated extraction rules using precision, recall, F1 score, coverage, and cardinality metrics.
-- Implemented fallback logic that uses an LLM to extract missing or insufficiently extracted values directly from page content.
-- Built a FastAPI backend for configuring, executing, and managing extraction runs.
-- Created a web interface with HTML, CSS, and JavaScript for entering URLs and target fields and for presenting results.
-- Persisted configurations, extraction rules, and results in PostgreSQL, with CSV export for further analysis.
-
-**Technologies:** Python, Scrapy, Ollama, FastAPI, PostgreSQL, XPath, HTML, CSS, JavaScript
+- Designed and implemented an end-to-end extraction pipeline with Python and Scrapy
+- Integrated local LLMs through Ollama to generate and optimize XPath selectors
+- Evaluated generated extraction rules with precision, recall, F1 score, coverage, and cardinality metrics
+- Implemented LLM fallback extraction when generated selectors were insufficient
+- Built a FastAPI backend and web interface for configuring, executing, and reviewing extraction runs
+- Persisted configurations, rules, and results in PostgreSQL with CSV export support
 
 ---
 
-### IoT Communication and REST API
+## Other Projects
 
-**Bachelor's Project**
+### IoT Communication & REST API
+**Rust · CoAP · REST API · PostgreSQL**
 
-Developed a REST API in Rust to process, store, and provide IoT sensor data. The project connected continuous device communication with database persistence and an API through which measurement data could be accessed by other applications.
-
-In addition to implementation, the project required close collaboration in a large team. In a group of 19 people, we planned work, aligned goals, tracked deadlines, and integrated the individual components into a shared demonstrator.
-
-**Key contributions and implementation:**
-
-- Developed a REST API in Rust to process and serve sensor data.
-- Connected PostgreSQL for persistent storage and querying of measurement data.
-- Implemented IoT device communication with CoAP Observe and keep-alive mechanisms for continuous data transfer.
-- Integrated the components into a demonstrator covering four sensor data collection and analysis use cases.
-- Contributed to project planning, goal definition, coordination, and regular team meetings.
-
-**Technologies:** Rust, CoAP, REST API, PostgreSQL, Git
-
----
+Bachelor project developed in a team of 19 people. Built parts of a Rust REST API for processing and serving IoT sensor data, integrated PostgreSQL persistence, and implemented continuous device communication using CoAP Observe and keep-alive mechanisms.
 
 ### Examination Management Software
+**Java · Jakarta EE · Maven · WildFly · Unit Testing**
 
-**University Project**
+University project developed in a six-person team. Implemented examination/course registration, appointment management, grade workflows, role-based permissions, and unit-tested backend logic using Java and Jakarta EE.
 
-Developed a web-based examination management system in a team of six. The system models common university processes and provides different features and permissions for students, lecturers, and administrative users.
+---
 
-The main focus was on a transparent application architecture, clear authorisation rules, and testable business logic. The application followed a Spring Boot-like architecture and was supported by unit tests.
+## Current Focus
 
-**Key contributions and implementation:**
+- Backend engineering with **Java / Spring Boot** and **C# / .NET**
+- Full-stack development with **React / TypeScript**
+- Relational data modelling with **PostgreSQL**
+- Containerized development with **Docker** and **Kubernetes**
+- Practical integration of **RAG, embeddings, vector search, and LLM APIs**
 
-- Implemented core domain functions for registering for and withdrawing from examinations and courses.
-- Developed appointment management, grade entry, and grade overview functionality.
-- Implemented role-based access control for different user groups.
-- Contributed to the backend architecture using Java, Jakarta EE, Maven, and WildFly.
-- Created and maintained unit tests to support software quality.
-
-**Technologies:** Java, Jakarta EE, Maven, WildFly, Unit Testing, Git
-
-## How I Work
-
-I enjoy learning new technical and domain-specific topics, structuring complex requirements, and turning them into maintainable software. Clear interfaces, clean data models, automated testing, and effective teamwork are particularly important to me.
+---
 
 ## Contact
 
-- Email: [gungor.engin@outlook.de](mailto:gungor.engin@outlook.de)
-- GitHub: [@eguengoer](https://github.com/eguengoer)
-- LinkedIn: [Engin Güngör](https://www.linkedin.com/in/engin-güngör-204ab6313?utm_source=share_via&utm_-content=profile&utm_medium=member_ios)
+- **Email:** [gungor.engin@outlook.de](mailto:gungor.engin@outlook.de)
+- **LinkedIn:** [Engin Güngör](https://www.linkedin.com/in/engin-güngör-204ab6313)
+- **GitHub:** [@eguengoer](https://github.com/eguengoer)
 
 ---
 
-_Open to junior software development roles in backend, full stack, and data-driven applications._
+**Open to backend and full-stack software engineering opportunities with Java / Spring Boot, C# / .NET.** or **Python**.
